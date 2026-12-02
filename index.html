@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe8f0">
+<title>A Day Made Just for You, Jna ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e889aa;--deep:#a94d70;--pale:#fff0f5;--cream:#fffaf7;--ink:#704557}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 15%,#fff 0 3%,transparent 25%),linear-gradient(145deg,#fff4f7,#fbdce7 55%,#fff3ee)}
+.hero-inner{max-width:720px;position:relative;z-index:2}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:#b66a87;font-weight:700}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(2.7rem,9vw,5.7rem);line-height:1.06;color:#a94d70;margin:18px 0}
+h1 em{font-weight:500}
+.sub{font-size:1.02rem;line-height:1.8;max-width:520px;margin:0 auto 25px;color:#80596a}
+.primary,.secondary{border:0;border-radius:999px;padding:14px 24px;background:#d96f98;color:white;box-shadow:0 10px 25px #d96f9840;font-weight:700;transition:.2s}
+.primary:hover,.secondary:hover{transform:translateY(-2px);box-shadow:0 14px 28px #d96f9855}
+.secondary{background:#fff;color:#ad5a7b;border:1px solid #f2c5d5;box-shadow:none}
+.hero-flower{font-size:2rem;display:block;margin:10px}
+.float{position:absolute;opacity:.65;animation:drift 7s ease-in-out infinite;pointer-events:none}
+.float:nth-child(1){left:8%;top:15%;font-size:2rem}.float:nth-child(2){right:9%;top:22%;font-size:1.6rem;animation-delay:1s}.float:nth-child(3){left:15%;bottom:15%;font-size:1.5rem;animation-delay:2s}.float:nth-child(4){right:13%;bottom:12%;font-size:2rem;animation-delay:3s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-20px) rotate(10deg)}}
+section{padding:78px 20px}
+.wrap{max-width:900px;margin:auto}
+.center{text-align:center}
+.kicker{color:#c27694;letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;font-weight:700}
+h2{font-size:clamp(2rem,6vw,3.3rem);color:#a94d70;margin:12px 0}
+.intro{line-height:1.8;color:#886878;max-width:580px;margin:0 auto}
+.memory{background:#fff7fa}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:34px}
+.photo-card{background:white;padding:10px 10px 17px;border-radius:16px;box-shadow:0 10px 30px #9e567015;transform:rotate(-1deg)}
+.photo-card:nth-child(2){transform:rotate(1.5deg)}.photo-card:nth-child(3){transform:rotate(-.5deg)}
+.photo-slot{height:300px;border-radius:10px;background:linear-gradient(145deg,#f9dce7,#fff1f5);display:grid;place-items:center;text-align:center;color:#b46b88;padding:0;overflow:hidden}
+.photo-slot img{width:100%;height:100%;object-fit:cover}
+.photo-card p{margin:13px 5px 0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;color:#956078}
+.letter-section{background:linear-gradient(145deg,#fff1f5,#fffaf7)}
+.envelope{max-width:560px;margin:32px auto 0;background:#fff;border:1px solid #f4d2de;border-radius:20px;padding:26px;box-shadow:0 16px 45px #b66a871a;text-align:center}
+.letter{display:none;text-align:left;line-height:1.9;color:#795667;background:#fff9fb;border-radius:14px;padding:22px;margin-top:20px;white-space:pre-line}
+.letter.open{display:block;animation:appear .5s ease}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.cake-section{text-align:center;background:#fff9f5}
+.cake{font-size:6rem;line-height:1.5;filter:drop-shadow(0 10px 12px #d18ba044)}
+.candle-note{min-height:30px;color:#a94d70;font-weight:600}
+footer{text-align:center;padding:38px 18px;background:#f9e2eb;color:#98647a;font-size:.9rem}
+.heart{position:fixed;bottom:-30px;z-index:20;pointer-events:none;animation:rise 4.5s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.confetti{position:fixed;top:-15px;width:9px;height:14px;z-index:30;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.9}}
+.music-hint{font-size:.78rem;color:#a7798c;margin-top:13px}
+@media(max-width:650px){.cards{grid-template-columns:1fr;max-width:380px;margin-left:auto;margin-right:auto}.photo-slot{height:420px}section{padding:62px 18px}.float:nth-child(1){left:4%}.float:nth-child(2){right:4%}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <span class="float">♡</span><span class="float">✿</span><span class="float">♡</span><span class="float">✧</span>
+  <div class="hero-inner">
+    <div class="eyebrow">a little surprise made with love</div>
+    <span class="hero-flower">🌷</span>
+    <h1>A Day Made<br><em>Just for You, Jna</em> ♡</h1>
+    <p class="sub">Today is all about you. So I made you a tiny corner of the internet, filled with love, little memories, and a few surprises.</p>
+    <button class="primary" onclick="openSurprise()">Open your surprise ♡</button>
+  </div>
+</header>
+
+<section class="memory" id="memories">
+  <div class="wrap center">
+    <div class="kicker">little pieces of us</div>
+    <h2>My favourite memories ♡</h2>
+    <p class="intro">Some moments deserve their own little place. These spaces are waiting for your favourite pictures together.</p>
+    <div class="cards">
+      <div class="photo-card"><div class="photo-slot"><img src="memory-1.jpg" alt="A favourite photo of Jna"></div><p>One of my favourite views ♡</p></div>
+      <div class="photo-card"><div class="photo-slot"><img src="memory-2.jpg" alt="A favourite photo of Jna"></div><p>Pretty in every little moment</p></div>
+      <div class="photo-card"><div class="photo-slot"><img src="memory-3.jpg" alt="A favourite photo of Jna"></div><p>A smile worth celebrating</p></div>
+      <div class="photo-card"><div class="photo-slot"><img src="memory-4.jpg" alt="A favourite photo of Jna"></div><p>My birthday girl, always ♡</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="memory" id="our-story">
+  <div class="wrap center">
+    <div class="kicker">the beginning of us</div>
+    <h2>Our little timeline ♡</h2>
+    <p class="intro">Four years of little moments, silly fights, and choosing to stay close.</p>
+    <div class="envelope" style="max-width:620px">
+      <div style="font-size:2rem">🌷</div>
+      <div class="kicker" style="margin-top:8px">13 October 2022</div>
+      <h2 style="font-size:2rem;margin:8px 0">The beginning</h2>
+      <p style="line-height:1.8;color:#80596a;margin:0">A classroom, a first look, and a story neither of us knew would become this special. Alhamdulillah for how far we've come. 🩷</p>
+    </div>
+  </div>
+</section>
+
+<section class="letter-section">
+  <div class="wrap center">
+    <div class="kicker">something from my heart</div>
+    <h2>A little letter for you</h2>
+    <p class="intro">A small envelope, holding words meant only for you.</p>
+    <div class="envelope">
+      <div style="font-size:3rem">💌</div>
+      <p style="font-family:'Playfair Display',serif;font-size:1.35rem;color:#a94d70">To my Jna</p>
+      <button class="primary" onclick="toggleLetter()">Open my letter</button>
+      <div class="letter" id="letter">Happy birthday meri jnn! 🩷 May you keep growing and shining... 😗
+
+We are together from 4 years bhaii. I think so hm dono ne ni socha hoga k hm aese dost bnei gy jo hazar laraiyo k bad b 2 fingers ki trha sath reh sktei, but we did it. Hm itna kreeb agay k abb hmaii ye pta haii k kbiii b hmre bhichh koi msla ni asktaa. Alhamdulillah 🩷
+
+Mjhe aaj b ydd haii k jbb mne tjhe pehli br dkha thaa, tuu class m bethi hoti thii. Obv wb mai tjhe api bolta thaa, but with the passage of time likeness brhti rhii. Mne mzk m hi shi but Zainn ko bola thaa k Alishbah teri bhabhi bnei gii. Ab ksi ko kya pta thaa k wo baat itni sach hoskti.
+
+U know it k maii tjhe us train m dekhha thaa. Mjhe hr moment ydd haiii. Hmri life mai chotei chotei moments ka itna kirdar haiii, jese academy m tere liye chair nikal ne wli baat — but obv maii ni nikal ska kiu k himt ni thiii... Mera tjhe pen marne wla scene or tera gali dene wla scene. Or hm stories to lga ty thy but dkhte ni thyyy. Mjhe abi b ydd hai, mai story lga krr soya thaa, subah tuu seen krli thii 😭 Phrr tu btya thaa Ayesha ne, ki uskai badd se hmara stories wlaa scene shuru hua thaaa.
+
+Phr passage of time k sathh chat pr ayeee, phrr laraiya ayee life maiii lekinnnnn 🤏🏻 itna sa b durr ni hoye, blkay or kreeeb atay rhei. Chotay chotay stepss liye hmnaiii. I knoww k hmnaiii dsro ki trha sb kxh foran ni kyaa, but hmnai harr aik moment ko enjoy kia. Isi wjah se insan ko jbb sb kxh bht asani se mil jaye to woo us chiz ki kadar ni krta.
+
+But abb Alishbah, tu or maiii bht kreeeb h. Itne k koiiii kxh b aakr bolei ga to yknnn ni ayee...
+
+Mai dil se bolu tooo maiiii 4 saal pehle js trha mhbt krta thaaa, aj b utni krta hu, or shydd ussaiii b bht zyda krta huu, or krta rhu gaa. Behtreen se behtr bnta rhu gaa insha'Allah tere liyeee. Aesii life bnaooo ga k kbi teri ankho m khushi k ilawa ksiii b trha ansu ni ayee gyyy. Tjheee itnaa special feeel krwao ga k kbi tu apni worth na bhuleii. Tjhee utna pyrr kru gaa jtna tu deserve krti haii. Meri jn, kbii b km ni hoga mera pyr tere liyee.
+
+I LOVE YOU 💕
+MAY THIS YEAR WILL BE THE BEST YEAR FOR YOU! 🩷</div>
+    </div>
+  </div>
+</section>
+
+<section class="cake-section">
+  <div class="wrap">
+    <div class="kicker">make a wish</div>
+    <h2>One more birthday surprise</h2>
+    <div class="cake" id="cake">🎂</div>
+    <p class="intro">Close your eyes, make a wish, and tap the button to blow out the candles.</p>
+    <button class="primary" onclick="blowCandles()">Blow the candles ✨</button>
+    <p class="candle-note" id="cakeNote"></p>
+  </div>
+</section>
+
+<section class="letter-section" id="one-more-thing">
+  <div class="wrap center">
+    <div class="kicker">one more thing, from my heart</div>
+    <h2>My biggest wish for us ♡</h2>
+    <p class="intro">There's something I've been carrying in my heart — something more meaningful than a birthday surprise.</p>
+    <div class="envelope" style="max-width:600px">
+      <div style="font-size:3rem">💍</div>
+      <p style="font-family:'Playfair Display',serif;font-size:1.45rem;color:#a94d70">Can I be your personal bodyguard for the rest of our life? ♡</p>
+      <button class="primary" onclick="document.getElementById('nikkahMessage').classList.toggle('open');burstHearts(24)">Open your special question ♡</button>
+      <div class="letter" id="nikkahMessage">Im here to ask uh for your special 3 words. I assure uh to make uh the happiest person in this world, and i promise to follow everything according to uhhh andd never ever do anything without your permission.
+
+After this, if u sayyy u dont want me to touch u, i will never doo, cuzz i lovee youu purely. And i no longer need to prove it. I know u needed to think, but here i am, as an gentleman, asking uh if i can be your personal bodyguard for the rest of our life.
+
+I need uh, and i will never let uh regret your decision. 🩷</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="memory" id="our-promises">
+  <div class="wrap center">
+    <div class="kicker">for all the years ahead</div>
+    <h2>A promise for our future ♡</h2>
+    <p class="intro">I can't promise that every day will be perfect. But I can promise to keep showing up, learning, and growing with you.</p>
+    <div class="envelope" style="max-width:650px;text-align:left;line-height:1.9">
+      <p>♡ To keep choosing us, even when life gets difficult.</p>
+      <p>♡ To listen, understand, and never let ego become bigger than our bond.</p>
+      <p>♡ To celebrate your dreams and support you as you grow.</p>
+      <p>♡ To make you feel valued, respected, safe, and loved.</p>
+      <p>♡ To build a future with patience, honesty, and Allah's blessings, Insha'Allah.</p>
+      <p style="text-align:center;font-family:'Playfair Display',serif;font-size:1.25rem;color:#a94d70;margin-top:22px">Our story doesn't end here. It's only beginning. 🩷</p>
+    </div>
+  </div>
+</section>
+
+<footer>Made with love, just for you, Jna. ♡<br><span style="font-size:.75rem">A little world that belongs to you.</span></footer>
+
+<script>
+function openSurprise(){document.getElementById('memories').scrollIntoView({behavior:'smooth'});burstHearts(22)}
+function toggleLetter(){document.getElementById('letter').classList.toggle('open');burstHearts(10)}
+function blowCandles(){document.getElementById('cake').textContent='🍰';document.getElementById('cakeNote').textContent='Wish made! May your year be as lovely as you. ♡';confetti();burstHearts(28)}
+function burstHearts(n){for(let i=0;i<n;i++){let h=document.createElement('span');h.className='heart';h.textContent=['♡','💗','💕','🌸'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(3+Math.random()*2)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),5200)}}
+function confetti(){for(let i=0;i<95;i++){let c=document.createElement('i');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=['#e889aa','#f6c8d8','#d7a6c4','#f4d58d','#ffffff'][Math.floor(Math.random()*5)];c.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),4500)}}
+
+</script>
+</body>
+</html>
