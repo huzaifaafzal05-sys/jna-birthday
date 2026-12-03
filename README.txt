@@ -1,20 +1,16 @@
 JNA BIRTHDAY WEBSITE
 
 Included:
-- Four gallery photos
+- One favourite gallery photo titled “My Favourite Pic”
 - Personal birthday letter inside the envelope
 - Timeline milestone: 13 October 2022
 - Interactive hearts, confetti, and birthday cake
-- Hidden personal Nikkah proposal reveal (custom wording)
+- Hidden nikkah proposal reveal
 - A promise section for the future
 - No countdown and no background music for now
 
-Preview:
-Open index.html in a browser.
-
-Publish free with GitHub Pages:
-1. Create a public GitHub repository, e.g. jna-birthday.
-2. Upload index.html and all four memory-*.jpg files.
-3. Open repository Settings > Pages.
-4. Choose Deploy from a branch, select main and / (root), then Save.
-5. Wait for GitHub to publish and share the URL it provides.
+Publish with GitHub Pages:
+1. Replace index.html in the repository with this updated version.
+2. Upload favourite-pic.jpg to the repository root.
+3. Delete the old memory-1.jpg, memory-2.jpg, memory-3.jpg, and memory-4.jpg files.
+4. Keep GitHub Pages set to Deploy from a branch, main, /(root).
